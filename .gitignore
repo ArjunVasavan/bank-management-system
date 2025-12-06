@@ -1,0 +1,6 @@
+*.zip
+*.o
+*.out
+a.out
+issues.md
+check_list.md
